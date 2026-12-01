@@ -45,6 +45,19 @@ export const PODCAST_EPISODES = [
       'défaire sa valise', 'avec préméditation', 'ne pas faire long feu',
     ],
   },
+  {
+    id: 4,
+    title: "L'imparfait (A) – Les dimanches chez Mamie Odile",
+    tense: 'Imparfait',
+    formId: 'imparfait',
+    audio: 'podcast/folge_04.mp3',
+    words: [
+      'dégénérer', 'décéder', 'retentir', 'débrancher', 'bégayer', 'bafouiller', 'intervenir',
+      'la grenouillère', 'le col roulé', 'la cruauté', "l'escroc", 'le bout', 'la fraternité', "l'asile",
+      'efflanqué', 'resplendissant', 'impassible', 'décapité', 'repoussant',
+      'faire mine de', 'Ça me dépasse', 'faire des histoires à',
+    ],
+  },
 ]
 
 export function episodeById(id) {
