@@ -58,6 +58,19 @@ export const PODCAST_EPISODES = [
       'faire mine de', 'Ça me dépasse', 'faire des histoires à',
     ],
   },
+  {
+    id: 5,
+    title: "L'imparfait (B) – Le dimanche du figuier et du berceau",
+    tense: 'Imparfait',
+    formId: 'imparfait',
+    audio: 'podcast/folge_05.mp3',
+    words: [
+      'frétiller', 'ronfler', "s'agiter", 'se tortiller', 'tapoter', "s'accroupir", 'rétorquer',
+      'le berceau', 'le jouet', 'le buisson', 'le figuier', 'le grillage', 'la clairière', 'la gorgée',
+      'lugubre', 'rancunier', 'apaisant', 'indigné', 'frêle',
+      'en pleine forme', 'ne pas se laisser abattre', 'on aurait dit',
+    ],
+  },
 ]
 
 export function episodeById(id) {
