@@ -71,6 +71,19 @@ export const PODCAST_EPISODES = [
       'en pleine forme', 'ne pas se laisser abattre', 'on aurait dit',
     ],
   },
+  {
+    id: 6,
+    title: "Le plus-que-parfait (A) – Le magasin d'occasions de Tonton Émile",
+    tense: 'Plus-que-parfait',
+    formId: 'plus-que-parfait',
+    audio: 'podcast/folge_06.mp3',
+    words: [
+      'empiler', 'coudre', 'enfiler', 'ramper', 'bourdonner', "s'épuiser", 'se moucher',
+      "le magasin d'occasions", 'le gobelet', 'le flacon', 'la planche', 'la poutre', 'le chignon', "l'évier", 'les sanglots',
+      'bondé', 'étroit', 'somptueux', 'ébloui',
+      'de son plein gré', 'laisser paraître', 'ça ne colle pas avec',
+    ],
+  },
 ]
 
 export function episodeById(id) {
