@@ -84,6 +84,18 @@ export const PODCAST_EPISODES = [
       'de son plein gré', 'laisser paraître', 'ça ne colle pas avec',
     ],
   },
+  {
+    id: 7,
+    title: "Le plus-que-parfait (B) – La nuit à l'animalerie de Madame Rosa",
+    tense: 'Plus-que-parfait',
+    formId: 'plus-que-parfait',
+    audio: 'podcast/folge_07.mp3',
+    words: [
+      "l'animalerie", 'le gardien', 'le gérant', 'les croquettes', 'le sédatif', 'les cernes', 'les frais', 'la dette', 'le tort', 'le fossé', 'la crasse',
+      'sale', 'affamé', 'dégoûté', 'roulé en boule',
+      'lécher', 'traîner', 'toquer à', 'gronder', 'insister', 'se mêler de', 'virer',
+    ],
+  },
 ]
 
 export function episodeById(id) {
